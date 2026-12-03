@@ -38,21 +38,13 @@ EDA/
 
 ## Projects
 
-  -----------------------------------------------------------------------
-  Project                 Description             Status
-  ----------------------- ----------------------- -----------------------
-  [Titanic](./Titanic/)   Exploring passenger     Completed
-                          data and factors        
-                          associated with         
-                          survival.               
+## Projects
 
-  Netflix                 Exploring Netflix       Planned
-                          movies and TV shows.    
-
-  Zomato                  Exploring restaurant    Planned
-                          data and related        
-                          patterns.               
-  -----------------------------------------------------------------------
+| Project | Description | Status |
+|---|---|---|
+| [Titanic](./Titanic/) | Exploring passenger data and factors associated with survival. | Completed |
+| Netflix | Exploring Netflix movies and TV shows. | Planned |
+| Zomato | Exploring restaurant data and related patterns. | Planned |
 
 ## Concepts I'm Learning
 
