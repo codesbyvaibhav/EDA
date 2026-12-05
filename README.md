@@ -32,6 +32,11 @@ EDA/
 │   ├── EDA.ipynb
 │   ├── data/
 │   └── README.md
+Zomato/
+├── Titanic/
+│   ├── zomato.py
+│   ├── data/
+│   └── README.md
 ```
 
 *More datasets and projects will be added over time.*
@@ -43,8 +48,7 @@ EDA/
 | Project | Description | Status |
 |---|---|---|
 | [Titanic](./Titanic/) | Exploring passenger data and factors associated with survival. | Completed |
-| Netflix | Exploring Netflix movies and TV shows. | Planned |
-| Zomato | Exploring restaurant data and related patterns. | Planned |
+| Zomato | Exploring restaurant data and related patterns. | Completed |
 
 ## Concepts I'm Learning
 
