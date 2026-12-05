@@ -48,9 +48,7 @@ Some columns initially contain text or mixed-format values. For example,
 ratings and prices require conversion to numeric formats, while the
 delivery-time column contains both delivery durations and status
 messages.
-
-> Make sure `zomato_dataset.csv` is available in the same directory as
-> the notebook, or update the file path in the notebook.
+.
 
 ## Project Workflow
 
@@ -204,7 +202,5 @@ machine learning work.
 
 ## Author
 
-**Your Name**
+**Vaibhav Pandey**
 
-Add your GitHub profile or contact details here if you want to make the
-repository more personal.
